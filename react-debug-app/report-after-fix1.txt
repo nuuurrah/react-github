@@ -1,0 +1,12 @@
+===== 3. After ticking "Review pull request" =====
+UI list : ['Write project brief', 'Review pull request', 'Plan sprint demo']
+UI stats: 1 of 3 tasks completed
+<App>
+  hooks: State[0]=[{id: 1, title: "Write project brief", done: true}, {id: 2, title: "Review pull request", done: true}, {id: 3, title: "Plan sprint demo", done: false}]  State[1]="all"
+  <AddTaskForm>
+    props: onAdd=ƒ addTask()
+    hooks: State[0]=""
+  <FilterBar>
+    props: filter="all"  onChange=ƒ bound dispatchSetState()
+  <TaskList>
+    props: tasks=[{id: 1, title: "Write project brief", done: true}, {id: 2, title: "Review pull request", done: true}, {id: 3, title: "Plan sprint demo", done: false}]  onToggle=ƒ toggleTask()  onDelete=ƒ deleteTask()

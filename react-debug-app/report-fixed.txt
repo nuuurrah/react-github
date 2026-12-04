@@ -1,0 +1,89 @@
+
+===== 1. Initial load =====
+UI list : ['Write project brief', 'Review pull request', 'Plan sprint demo']
+UI stats: 1 of 3 tasks completed
+<App>
+  hooks: State[0]=[{id: 1, title: "Write project brief", done: true}, {id: 2, title: "Review pull request", done: false}, {id: 3, title: "Plan sprint demo", done: false}]  State[1]="all"
+  <AddTaskForm>
+    props: onAdd=ƒ addTask()
+    hooks: State[0]=""
+  <FilterBar>
+    props: filter="all"  onChange=ƒ bound dispatchSetState()
+  <TaskList>
+    props: tasks=[{id: 1, title: "Write project brief", done: true}, {id: 2, title: "Review pull request", done: false}, {id: 3, title: "Plan sprint demo", done: false}]  onToggle=ƒ toggleTask()  onDelete=ƒ deleteTask()
+    <TaskItem key="1">
+      props: task={id: 1, title: "Write project brief", done: true}  onToggle=ƒ toggleTask()  onDelete=ƒ deleteTask()
+    <TaskItem key="2">
+      props: task={id: 2, title: "Review pull request", done: false}  onToggle=ƒ toggleTask()  onDelete=ƒ deleteTask()
+    <TaskItem key="3">
+      props: task={id: 3, title: "Plan sprint demo", done: false}  onToggle=ƒ toggleTask()  onDelete=ƒ deleteTask()
+  <Stats>
+    props: tasks=[{id: 1, title: "Write project brief", done: true}, {id: 2, title: "Review pull request", done: false}, {id: 3, title: "Plan sprint demo", done: false}]
+
+===== 2. After clicking "all" filter =====
+UI list : ['Write project brief', 'Review pull request', 'Plan sprint demo']
+UI stats: 1 of 3 tasks completed
+<App>
+  hooks: State[0]=[{id: 1, title: "Write project brief", done: true}, {id: 2, title: "Review pull request", done: false}, {id: 3, title: "Plan sprint demo", done: false}]  State[1]="all"
+  <AddTaskForm>
+    props: onAdd=ƒ addTask()
+    hooks: State[0]=""
+  <FilterBar>
+    props: filter="all"  onChange=ƒ bound dispatchSetState()
+  <TaskList>
+    props: tasks=[{id: 1, title: "Write project brief", done: true}, {id: 2, title: "Review pull request", done: false}, {id: 3, title: "Plan sprint demo", done: false}]  onToggle=ƒ toggleTask()  onDelete=ƒ deleteTask()
+    <TaskItem key="1">
+      props: task={id: 1, title: "Write project brief", done: true}  onToggle=ƒ toggleTask()  onDelete=ƒ deleteTask()
+    <TaskItem key="2">
+      props: task={id: 2, title: "Review pull request", done: false}  onToggle=ƒ toggleTask()  onDelete=ƒ deleteTask()
+    <TaskItem key="3">
+      props: task={id: 3, title: "Plan sprint demo", done: false}  onToggle=ƒ toggleTask()  onDelete=ƒ deleteTask()
+  <Stats>
+    props: tasks=[{id: 1, title: "Write project brief", done: true}, {id: 2, title: "Review pull request", done: false}, {id: 3, title: "Plan sprint demo", done: false}]
+
+===== 3. After ticking "Review pull request" =====
+UI list : ['Write project brief', 'Review pull request', 'Plan sprint demo']
+UI stats: 2 of 3 tasks completed
+<App>
+  hooks: State[0]=[{id: 1, title: "Write project brief", done: true}, {id: 2, title: "Review pull request", done: true}, {id: 3, title: "Plan sprint demo", done: false}]  State[1]="all"
+  <AddTaskForm>
+    props: onAdd=ƒ addTask()
+    hooks: State[0]=""
+  <FilterBar>
+    props: filter="all"  onChange=ƒ bound dispatchSetState()
+  <TaskList>
+    props: tasks=[{id: 1, title: "Write project brief", done: true}, {id: 2, title: "Review pull request", done: true}, {id: 3, title: "Plan sprint demo", done: false}]  onToggle=ƒ toggleTask()  onDelete=ƒ deleteTask()
+    <TaskItem key="1">
+      props: task={id: 1, title: "Write project brief", done: true}  onToggle=ƒ toggleTask()  onDelete=ƒ deleteTask()
+    <TaskItem key="2">
+      props: task={id: 2, title: "Review pull request", done: true}  onToggle=ƒ toggleTask()  onDelete=ƒ deleteTask()
+    <TaskItem key="3">
+      props: task={id: 3, title: "Plan sprint demo", done: false}  onToggle=ƒ toggleTask()  onDelete=ƒ deleteTask()
+  <Stats>
+    props: tasks=[{id: 1, title: "Write project brief", done: true}, {id: 2, title: "Review pull request", done: true}, {id: 3, title: "Plan sprint demo", done: false}]
+
+===== 4. After deleting task 1 and adding two tasks =====
+UI list : ['Review pull request', 'Plan sprint demo', 'Book venue', 'Send invites']
+UI stats: 1 of 4 tasks completed
+<App>
+  hooks: State[0]=[{id: 2, title: "Review pull request", done: true}, {id: 3, title: "Plan sprint demo", done: false}, {id: "5b7b77fd-3111-47ab-8a8f-bf0af5b9e260", title: "Book venue", done: false}, {id: "44430efd-d96f-42db-92eb-9ba24d4afee7", title: "Send invites", done: false}]  State[1]="all"
+  <AddTaskForm>
+    props: onAdd=ƒ addTask()
+    hooks: State[0]=""
+  <FilterBar>
+    props: filter="all"  onChange=ƒ bound dispatchSetState()
+  <TaskList>
+    props: tasks=[{id: 2, title: "Review pull request", done: true}, {id: 3, title: "Plan sprint demo", done: false}, {id: "5b7b77fd-3111-47ab-8a8f-bf0af5b9e260", title: "Book venue", done: false}, {id: "44430efd-d96f-42db-92eb-9ba24d4afee7", title: "Send invites", done: false}]  onToggle=ƒ toggleTask()  onDelete=ƒ deleteTask()
+    <TaskItem key="2">
+      props: task={id: 2, title: "Review pull request", done: true}  onToggle=ƒ toggleTask()  onDelete=ƒ deleteTask()
+    <TaskItem key="3">
+      props: task={id: 3, title: "Plan sprint demo", done: false}  onToggle=ƒ toggleTask()  onDelete=ƒ deleteTask()
+    <TaskItem key="5b7b77fd-3111-47ab-8a8f-bf0af5b9e260">
+      props: task={id: "5b7b77fd-3111-47ab-8a8f-bf0af5b9e260", title: "Book venue", done: false}  onToggle=ƒ toggleTask()  onDelete=ƒ deleteTask()
+    <TaskItem key="44430efd-d96f-42db-92eb-9ba24d4afee7">
+      props: task={id: "44430efd-d96f-42db-92eb-9ba24d4afee7", title: "Send invites", done: false}  onToggle=ƒ toggleTask()  onDelete=ƒ deleteTask()
+  <Stats>
+    props: tasks=[{id: 2, title: "Review pull request", done: true}, {id: 3, title: "Plan sprint demo", done: false}, {id: "5b7b77fd-3111-47ab-8a8f-bf0af5b9e260", title: "Book venue", done: false}, {id: "44430efd-d96f-42db-92eb-9ba24d4afee7", title: "Send invites", done: false}]
+
+===== Console warnings/errors =====
+(none)

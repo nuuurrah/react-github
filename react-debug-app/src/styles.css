@@ -1,0 +1,5 @@
+body { font-family: system-ui, sans-serif; max-width: 520px; margin: 40px auto; color: #222; }
+li { display: flex; gap: 8px; align-items: center; padding: 4px 0; }
+li.done span { text-decoration: line-through; color: #888; }
+.filters button[aria-pressed="true"] { font-weight: bold; }
+.stats { margin-top: 16px; color: #555; }
